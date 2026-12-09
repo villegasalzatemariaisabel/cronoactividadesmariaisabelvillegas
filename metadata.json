@@ -1,0 +1,6 @@
+{
+  "name": "Cronos SENA · Gestión Empresarial",
+  "description": "Cronograma académico móvil para programar entregas finales de competencias del Tecnólogo en Gestión Empresarial SENA, con recordatorios, notas de clase y multimedia dinámico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
